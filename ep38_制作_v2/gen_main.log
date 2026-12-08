@@ -1,0 +1,23 @@
+D1a OK 4649375
+D1b OK 4800659
+D2a OK 4429693
+D2b OK 4418754
+D3a OK 4926715
+D3b OK 4926194
+D4a OK 4375729
+D4b OK 4644848
+D5a OK 4522327
+D5b ERR RemoteDisconnected Remote end closed connection without response
+D5c OK 4300333
+C1 ERR RemoteDisconnected Remote end closed connection without response
+C2 OK 4502534
+C3 ERR RemoteDisconnected Remote end closed connection without response
+C4 OK 4232834
+C5 OK 4489947
+C6 OK 4137310
+D1b_var OK 4793183
+D5b_var base missing
+C3_var base missing
+C4_var OK 4226843
+C1_var base missing
+DONE
