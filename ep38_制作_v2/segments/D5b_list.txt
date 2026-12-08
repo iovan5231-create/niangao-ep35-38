@@ -1,0 +1,7 @@
+file '/home/hatch/workspace/niangao-ep35-38/ep38_制作_v2/segments/D5b_chunk00.mp4'
+file '/home/hatch/workspace/niangao-ep35-38/ep38_制作_v2/segments/D5b_chunk01.mp4'
+file '/home/hatch/workspace/niangao-ep35-38/ep38_制作_v2/segments/D5b_chunk02.mp4'
+file '/home/hatch/workspace/niangao-ep35-38/ep38_制作_v2/segments/D5b_chunk03.mp4'
+file '/home/hatch/workspace/niangao-ep35-38/ep38_制作_v2/segments/D5b_chunk04.mp4'
+file '/home/hatch/workspace/niangao-ep35-38/ep38_制作_v2/segments/D5b_chunk05.mp4'
+file '/home/hatch/workspace/niangao-ep35-38/ep38_制作_v2/segments/D5b_chunk06.mp4'

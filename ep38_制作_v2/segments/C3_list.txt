@@ -1,0 +1,4 @@
+file '/home/hatch/workspace/niangao-ep35-38/ep38_制作_v2/segments/C3_chunk00.mp4'
+file '/home/hatch/workspace/niangao-ep35-38/ep38_制作_v2/segments/C3_chunk01.mp4'
+file '/home/hatch/workspace/niangao-ep35-38/ep38_制作_v2/segments/C3_chunk02.mp4'
+file '/home/hatch/workspace/niangao-ep35-38/ep38_制作_v2/segments/C3_chunk03.mp4'
