@@ -1,0 +1,14 @@
+clips/media-generation-c01-0-a1be61e0-dbba-4a49-b2e1-df218937656c.mp4|2.2|
+clips/media-generation-c03-0-b30d233f-f3b6-46a9-bc91-e0b422b62d33.mp4|2.2|
+clips/media-generation-c07-0-2dfd4444-a1c7-4941-b1d8-54049ec10b23.mp4|1.1|
+clips/media-generation-c04-0-f98cd48d-c63e-4466-a282-752a32bffc5c.mp4|2.2|
+clips/media-generation-c06-0-bda75012-82dd-4575-b88e-4f2d4985ed94.mp4|1.1|
+clips/media-generation-c08-0-97645a89-3535-4f0c-8292-ca0e8641f6ee.mp4|2.2|
+clips/media-generation-c09-0-365fda30-74ed-4123-9c6f-cc8a91608968.mp4|2.2|
+clips/media-generation-c10-0-e0a0f7e4-8ce3-4424-9380-8c989a5c22d7.mp4|1.1|
+clips/media-generation-c11-0-6f21e42b-a6f7-4d79-9977-f911b2a497f9.mp4|2.2|
+clips/media-generation-c12-0-65d69481-164c-4656-bff6-cfff29b4ef99.mp4|2.2|
+clips/media-generation-c13-0-5c419654-d9de-4184-ad56-da983733317f.mp4|1.1|
+clips/media-generation-c14-0-3804ba8e-44f9-4117-9ce9-8b8f6c5d2ef6.mp4|2.2|
+clips/media-generation-c15-0-fae66ebf-a917-4735-8bd9-d2fc629acfac.mp4|2.2|text/bub_c15_canvas.png
+clips/media-generation-c16-0-4ed29b7f-adea-4861-b738-480248446774.mp4|1.46|text/bub_c16_canvas.png
