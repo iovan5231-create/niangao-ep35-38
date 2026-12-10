@@ -1,0 +1,13 @@
+EP39 当前选图（2026-12-10 13:26 版，尤凡逐轮审后）
+目录：ep39_制作_v1/scenes_muse/
+S1 悠闲（心声：好悠闲啊……）      media-generation-ep39-s1-0-19ef0e94-a076-4c2b-9ee6-e9e1a2b6e98c.jpg
+S2 面粉·死鱼眼（标注：面粉）       media-generation-ep39-s2-0-df9f136b-4b31-4cd8-ab7d-4db5d5db3140.jpg
+S3 侧瞟（心声：好像有点安静……）   media-generation-ep39-s3-2-0-1ea4bf9c-c08f-49be-af6e-2bd1407c522e.jpg
+S4 口红·面瘫（标注：口红）         media-generation-ep39-s4-0-118c8920-1a82-460d-92cb-f13a295ba8a0.jpg
+S5 不安睁圆（心声：安静得不太对劲……） media-generation-ep39-s5-2-0-ae05961d-9bf2-4aca-ac81-ba3398ab22ee.jpg
+S6 剪头发·抽搐（标注：头发，勉强过） media-generation-ep39-s6-4-0-dbaa6dfe-a83d-4ba8-a93a-596062c4badf.jpg
+S7 斜眼预感（心声：感觉有什么不好的事情发生……） media-generation-ep39-s7-2-0-3d661423-1fac-4080-9cbb-43106ccfba9a.jpg
+S8 开门·面霜大案起               media-generation-ep39-s8-v3-0-07a93306-f618-4ac6-a25f-80e4299442cf.jpg
+S9 面霜现场·忍耐（标注：最贵的面霜） media-generation-ep39-s9-5-0-a76aace0-e6f0-4740-be9b-eb764c675702.jpg
+S10 爆炸+心虚（台词：妈妈，不是我。） media-generation-ep39-s10-6-0-64945541-4973-47cf-a85d-555c69f5e91f.jpg
+文字页：尤凡用 Seedance 5.5 自出（锚图+提示词已给），回来后 Muse 裁贴合成。

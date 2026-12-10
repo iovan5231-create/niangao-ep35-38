@@ -1,0 +1,14 @@
+EP39 选图 v5（2026-12-10 00:28）：S1/S2/S3/S4/S5/S7/S8 沿用 v4 锚定版；
+S6/S9/S10 改用尤凡 00:27 指定眼位重出的新版（v4 所列的旧版三张已作废）。
+S1=media-generation-ep39-s1-0-19ef0e94-a076-4c2b-9ee6-e9e1a2b6e98c.jpg
+S2=media-generation-ep39-s2-0-df9f136b-4b31-4cd8-ab7d-4db5d5db3140.jpg
+S3=media-generation-ep39-s3-0-341ba135-051b-4598-88f2-f1c7e98f1a0b.jpg
+S4=media-generation-ep39-s4-0-118c8920-1a82-460d-92cb-f13a295ba8a0.jpg
+S5=media-generation-ep39-s5-0-0e572680-9519-415c-9db9-332243351fe9.jpg
+S6=media-generation-ep39-s6-2-0-c3d45f0e-a57a-4deb-9c3b-5075c0d2b27b.jpg
+S7=media-generation-ep39-s7-0-2e247ac5-b4bc-490f-9b44-0ed777774f86.jpg
+S8=media-generation-ep39-s8-v3-0-07a93306-f618-4ac6-a25f-80e4299442cf.jpg
+S9=media-generation-ep39-s9-2-0-44b0b0e6-f2f8-4bd7-b86f-2b06028871f4.jpg
+S10=media-generation-ep39-s10-2-0-954694eb-32ca-4dfe-a999-d217315d14e9.jpg
+审图页：scenes_muse/EP39_审图_重出三张.jpg
+状态：S4 已过；S6/S9/S10 重出待尤凡审；其余暂按通过计。文字页 6 块待定（等 12 月 22 日额度或她豆包 App 出）。
